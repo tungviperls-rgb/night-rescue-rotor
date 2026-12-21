@@ -1,0 +1,16 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #050a14;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  background: #050a14;
+  cursor: crosshair;
+}
